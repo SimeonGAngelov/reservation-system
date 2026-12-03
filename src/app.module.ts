@@ -7,6 +7,7 @@ import { AuthModule } from './auth/auth.module';
 import { PrismaModule } from './prisma/prisma.module';
 import { ServicesModule } from './services/services.module';
 import { WorkerModule } from './worker/worker.module';
+import { WorkingHoursModule } from './working-hours/working-hours.module';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
@@ -26,6 +27,7 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
     PrismaModule,
     ServicesModule,
     WorkerModule,
+    WorkingHoursModule,
   ],
   controllers: [AppController],
   providers: [AppService],
